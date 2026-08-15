@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #8b5e3c, #c48a5a);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Section Styling */
+section {
+    padding: 40px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8b5e3c;
+    font-size: 32px;
+}
+
+/* Cards */
+article {
+    background-color: white;
+    width: 300px;
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-8px);
+}
+
+/* Images */
+img {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Handmade Items */
+article h3 {
+    margin-top: 15px;
+    color: #8b5e3c;
+}
+
+/* Artist Bio */
+section p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* Gallery */
+.gallery {
+    text-align: center;
+}
+
+.gallery img {
+    width: 250px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+.gallery {
+    text-align: center;
+}
+
+.gallery img {
+    width: 280px;
+    height: 220px;
+    object-fit: cover;
+    margin: 12px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+.items-container {
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:20px
+    padding: 20px;
+}
+article{
+    background-color: white;
+    border-radius: 12px;
+    padding:15px;
+    border: 12px;
+    text-align:center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    height: 420px;
+}
+
+article img {
+    width: 100%;
+    height:220px;
+    object-fit: cover;
+    border-radius:10px ;
+}
+
+article h3 {
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+article p {
+    font-size: 14px;
+
+}
+.artist-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap:25px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.artist-container article {
+    width:250px;
+    background-color: white;
+    padding:15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+ 
+.artist-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
